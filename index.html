@@ -4,8 +4,104 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title> </title>
-<style>html,body{margin:0;min-height:100vh;background:#fff}</style>
+<title>Nipro – Live Longer. Live Better.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: {
+      colors: { nipro: '#003CA6', 'nipro-dam': '#002A75', 'nipro-nhat': '#EEF3FC', muc: '#14213D', phu: '#52607A' },
+      fontFamily: { sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'] }
+    } }
+  };
+</script>
 </head>
-<body></body>
+<body class="min-h-screen bg-nipro-nhat font-sans text-muc antialiased">
+
+  <header class="bg-white">
+    <div class="mx-auto flex max-w-3xl justify-center px-6 py-6 sm:py-8">
+      <img src="logo-nipro.png" width="960" height="256" alt="Nipro – Live Longer. Live Better."
+           class="h-auto w-60 sm:w-72">
+    </div>
+    <div class="h-1 bg-nipro"></div>
+  </header>
+
+  <main class="mx-auto max-w-3xl px-4 pb-10 pt-6 sm:px-6 sm:pt-8">
+
+    <section aria-labelledby="td-video">
+      <h1 id="td-video" class="mb-3 text-xl font-bold sm:text-2xl">Giới thiệu Nipro</h1>
+      <div class="aspect-video overflow-hidden rounded-2xl bg-black shadow-lg shadow-nipro/10">
+        <iframe class="h-full w-full"
+          src="https://www.youtube-nocookie.com/embed/5izazbgZUM0?autoplay=1&mute=1&playsinline=1&rel=0"
+          title="Video giới thiệu Nipro (tiếng Việt)"
+          allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p class="mt-2 text-sm text-phu">Video tự chạy ở chế độ tắt tiếng. Chạm vào video để bật âm thanh.</p>
+    </section>
+
+    <nav class="mt-8" aria-labelledby="td-web">
+      <h2 id="td-web" class="mb-3 text-xl font-bold sm:text-2xl">Trang web của Nipro</h2>
+      <ul class="grid gap-3 sm:grid-cols-2">
+
+        <li>
+          <a href="https://www.nipro.co.jp/en/" target="_blank" rel="noopener"
+             class="group flex h-full items-center gap-4 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-nipro/10 transition hover:ring-2 hover:ring-nipro focus-visible:outline focus-visible:outline-4 focus-visible:outline-nipro motion-reduce:transition-none">
+            <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-nipro text-sm font-bold text-white" aria-hidden="true">JP</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold leading-snug">Nipro Corporation</span>
+              <span class="block text-sm text-phu">Công ty mẹ tại Nhật Bản</span>
+              <span class="mt-1 block truncate text-xs font-medium text-nipro">nipro.co.jp</span>
+            </span>
+            <svg class="h-5 w-5 shrink-0 text-nipro" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7"/></svg>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.niproasia.com.sg/" target="_blank" rel="noopener"
+             class="group flex h-full items-center gap-4 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-nipro/10 transition hover:ring-2 hover:ring-nipro focus-visible:outline focus-visible:outline-4 focus-visible:outline-nipro motion-reduce:transition-none">
+            <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-nipro text-sm font-bold text-white" aria-hidden="true">SG</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold leading-snug">Nipro Singapore</span>
+              <span class="block text-sm text-phu">Quản lý khu vực châu Á</span>
+              <span class="mt-1 block truncate text-xs font-medium text-nipro">niproasia.com.sg</span>
+            </span>
+            <svg class="h-5 w-5 shrink-0 text-nipro" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7"/></svg>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.niprosales.com.vn/" target="_blank" rel="noopener"
+             class="group flex h-full items-center gap-4 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-nipro/10 transition hover:ring-2 hover:ring-nipro focus-visible:outline focus-visible:outline-4 focus-visible:outline-nipro motion-reduce:transition-none">
+            <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-nipro text-sm font-bold text-white" aria-hidden="true">VN</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold leading-snug">Nipro Việt Nam</span>
+              <span class="block text-sm text-phu">Nipro Sales Việt Nam</span>
+              <span class="mt-1 block truncate text-xs font-medium text-nipro">niprosales.com.vn</span>
+            </span>
+            <svg class="h-5 w-5 shrink-0 text-nipro" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7"/></svg>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.np.nipro-pharma.co.jp/english/production-bases/nipro-pharma-vietnam/" target="_blank" rel="noopener"
+             class="group flex h-full items-center gap-4 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-nipro/10 transition hover:ring-2 hover:ring-nipro focus-visible:outline focus-visible:outline-4 focus-visible:outline-nipro motion-reduce:transition-none">
+            <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-nipro text-white" aria-hidden="true">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 21V10l6 4v-4l6 4V4h5v17H3Z"/></svg>
+            </span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold leading-snug">Nipro Pharma Việt Nam</span>
+              <span class="block text-sm text-phu">Nhà máy dược phẩm</span>
+              <span class="mt-1 block truncate text-xs font-medium text-nipro">nipro-pharma.co.jp</span>
+            </span>
+            <svg class="h-5 w-5 shrink-0 text-nipro" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7"/></svg>
+          </a>
+        </li>
+
+      </ul>
+    </nav>
+  </main>
+</body>
 </html>
